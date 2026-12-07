@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+type: software
+title: "AuthLens"
+version: "2.0.0"
+date-released: "2026-12-07"
+license: "MIT"
+repository-code: "https://github.com/yangdw2024/AuthLens"
+url: "https://github.com/yangdw2024/AuthLens"
+authors:
+  - family-names: "Yang"
+    given-names: "dw"
+    orcid: "https://orcid.org/0009-0006-6247-4924"
+abstract: "Local-first sign-in diagnostics for Chrome and Edge. Google QR verification guidance, OAuth error hints, and private on-device feedback."
+keywords:
+  - "authentication"
+  - "browser-extension"
+  - "chrome-extension"
+  - "diagnostics"
+  - "oauth"
+  - "typescript"
