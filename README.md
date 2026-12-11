@@ -1,6 +1,7 @@
 # AuthLens · 登录诊断
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24932671.svg)](https://doi.org/10.5281/zenodo.24932671)
+[![Release](https://img.shields.io/github/v/release/yangdw2024/AuthLens?style=flat-square&color=2563eb&label=Release)](https://github.com/yangdw2024/AuthLens/releases) [![CI](https://img.shields.io/github/actions/workflow/status/yangdw2024/AuthLens/build.yml?branch=main&style=flat-square&logo=githubactions&logoColor=white&label=CI)](https://github.com/yangdw2024/AuthLens/actions/workflows/build.yml) [![Website](https://img.shields.io/badge/Website-Live_Portal-2563eb?style=flat-square&logo=githubpages&logoColor=white)](https://yangdw2024.github.io/AuthLens/) [![License](https://img.shields.io/github/license/yangdw2024/AuthLens?style=flat-square)](LICENSE) [![Platform](https://img.shields.io/badge/platform-Chrome_%7C_Edge-475569?style=flat-square)](https://yangdw2024.github.io/AuthLens/)
 
 AuthLens 是从 Haven 的 Google QR SMS Helper 衍生的 Manifest V3 浏览器扩展。遇到扫码验证、授权未完成或应用回调报错时，在发生问题的标签页点击工具栏图标，可查看页面分类、浏览器给出的环境线索和相应操作建议。中英文界面可随浏览器语言切换。
 
